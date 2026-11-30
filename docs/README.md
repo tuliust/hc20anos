@@ -13,7 +13,7 @@ source_files:
 
 # Documentação canônica — EVENTOHC
 
-Revisão editorial 30/11/2026. Preserva contratos especializados e paths exigidos por geradores e audit:docs. A hierarquia identifica uma fonte responsável por assunto; o [índice técnico detalhado](index.md) é referência de inventário. **Governança vigente:** somente conectores; não acionar Actions, reativar executores, alterar ambiente, publicar, executar migrations/repair, cobrar, reembolsar, transferir, emitir ingresso, registrar check-in ou enviar comunicação real durante revisão documental. Procedimentos de execução são referências para janela autorizada e ambiente isolado.
+Revisão editorial 30/11/2026. Estado de produto versionado: evento cancelado em 25/09, vendas encerradas, comunidade/acervo permanente. Fluxos financeiros são históricos e de conciliação; não reabrir vendas. Contribuições de fotos/memórias/enquetes válidas têm publicação direta desde 26/09, comentários desde 29/09, sem abolir autorização, privacidade e moderação posterior. Preserva contratos especializados e paths exigidos por geradores e audit:docs. A hierarquia identifica uma fonte responsável por assunto; o [índice técnico detalhado](index.md) é referência de inventário. **Governança vigente:** somente conectores; não acionar Actions, reativar executores, alterar ambiente, publicar, executar migrations/repair, cobrar, reembolsar, transferir, emitir ingresso, registrar check-in ou enviar comunicação real durante revisão documental. Procedimentos de execução são referências para janela autorizada e ambiente isolado.
 
 | Tema | Fonte responsável |
 |---|---|

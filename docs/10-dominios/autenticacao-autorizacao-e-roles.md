@@ -251,3 +251,7 @@ A Fase 1 valida o banco local reproduzido. Ainda dependem de ensaio separado:
 - Storage e upload real;
 - carga, concorrência e abuso em ambiente conectado;
 - dispositivos e operação presencial.
+
+## Superfícies de autorização consolidadas em setembro
+
+Separar RLS, grants, guards de UI e checagem interna das RPCs. /buscar tem contribuição pública minimizada, detalhes apenas à gestão; retorno de checkout por token limita-se ao status de pagamento. Reivindicação/disputa administrativa usa RPC dedicada, e colunas de identidade de profiles são protegidas. As migrations de 29/09 criaram RPCs restritas de registro de auditoria (`record_site_page_view`, `record_client_audit_event`) e endureceram escrita direta em audit_logs; não conceder INSERT genérico ao cliente. Preservar autorização e validação dos eventos registrados. Contratos versionados não são prova de efetividade remota; não reativar ou executar testes reais.

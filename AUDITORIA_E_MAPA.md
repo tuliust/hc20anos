@@ -18,7 +18,10 @@
 
 ## Contradições resolvidas
 
-- Julho descrevia três produtos; migrations 16/09 implementaram lote single/produto simple, preço por participante. Não tratar valores históricos como oferta atual.
+- Julho descrevia três produtos; migrations 16/09 implementaram lote single/produto simple e preço por participante; 17/09 incluiu acompanhantes de externo elegível. Em 25/09 a migration cancelou o evento, fechou vendas e converteu site em comunidade/acervo permanente. Não reabrir venda, nem tratar valores históricos como oferta atual.
+- A migration de 25/09 prepara reembolso administrativo integral auditável sem acionar o provedor; processamento permanece em refund-processor. Não presumir reembolsos concluídos.
+- Em 26/09, fotos, memórias e enquetes válidas passaram a publicação direta; 29/09 comentários diretos em fotos aprovadas. Estados de ocultação, marcações, remoções e controles de privacidade permanecem.
+- Em 27–29/09, consulta por token limitada a payment_status; diretório/people/bio minimizados, revisão de claims/disputas via RPC e proteção de identidade/registro de auditoria. Código versionado não confirma estado remoto.
 - WhatsApp desabilitado em 20–21/09 foi removido em 22/09; worker atual usa Resend. Não reativar.
 - /buscar preserva contribuição pública, mas migration 27/09 substituiu privacidade: diretório minimizado, gestão privada, proteção contra sobrescrita e rate limit.
 - Toolchain Node 22.23.2/npm 10.9.8/Vite 6.4.3 confirmado no package.json. Preservar Node global e arquivos locais.
@@ -27,3 +30,5 @@
 ## Limites
 
 **Governança vigente:** somente conectores; não acionar Actions, reativar executores, alterar ambiente, publicar, executar migrations/repair, cobrar, reembolsar, transferir, emitir ingresso, registrar check-in ou enviar comunicação real durante revisão documental. Procedimentos de execução são referências para janela autorizada e ambiente isolado. HC-015 depende de gates do checklist, HC-016 de publicação controlada. Revisão dirigida aos conteúdos modificados e fontes de maior impacto, não certificação semântica integral dos 109 arquivos nem leitura dos backups compactados privados. A pasta de backups contém bundles, manifesto e ZIP de laboratório. Originais preservados por hash de objeto Git e [manifesto SHA-256](docs/historico/MANIFESTO_SHA256.txt) completo (111/111). Cada tamanho e SHA-1 do objeto Git foram recalculados a partir dos bytes retornados pela referência original e coincidiram com o inventário; o SHA-256 foi calculado dos mesmos bytes, sem divergências. A árvore das cópias foi conferida por igualdade do blob. Não declarar HC-014 concluída sem critério verificado.
+
+A revisão transversal recuperou as decisões posteriores a 21/09 e atualizou as áreas diretamente responsáveis, sem alterar generated, schema, código ou automação. Documentos antigos de release/QA são baselines datadas; os procedimentos de compra/entrada são referência para testes sintéticos, não autorização de novo evento.

@@ -144,7 +144,7 @@ Uma solicitação deve registrar:
 - pagamento do provedor relacionado;
 - timestamps e auditoria.
 
-A criação da solicitação não executa o reembolso automaticamente.
+A criação da solicitação não executa o reembolso automaticamente. O evento foi cancelado em 25/09; `admin_prepare_event_cancellation_refund` prepara solicitação administrativa integral e auditável para pedido elegível, pago e com identificação financeira. A execução continua exclusivamente no `refund-processor`. Não presumir que todos os pedidos foram reembolsados nem acionar a operação real nesta revisão. Check-in e ingressos ficam para histórico e QA sintético.
 
 ## Revisão administrativa
 
