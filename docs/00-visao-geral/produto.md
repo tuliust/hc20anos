@@ -103,3 +103,6 @@ Uma capacidade só deve ser descrita como vigente quando estiver sustentada por 
 - teste automatizado vigente;
 - contrato público ou RPC efetivamente consumido;
 - operação documentada e confirmada em ambiente apropriado.
+## Direção de produto consolidada
+
+Reencontro, memória, pertencimento e operação coexistem; não reduzir a experiência a checkout. Narrativa 2004 → 2005 → 2006 → 2016 → 2026, “20 anos depois — aqui estamos”; identidade nostálgica, elegante, institucional e contemporânea. Mobile-first em perfil, contatos, foto, enquetes, compra e QR. O evento de setembro é histórico nesta revisão; não divulgar data, local, valores, vendas abertas ou capacidade física sem confirmar CMS e catálogo atuais. Modelos antigos não prevalecem sobre lote único de setembro. [Catálogo](../10-dominios/catalogo-de-ingressos.md), [mutirão](../10-dominios/mutirao-contatos.md), [design](../DESIGN_SYSTEM.md).

@@ -26,11 +26,27 @@ Preparar um ambiente reproduzível para executar o frontend, validar o build e, 
 
 ## Pré-requisitos
 
-- Node.js 22, versão usada no CI;
-- npm;
+- Node.js **22.23.2** e npm **10.9.8**, pins do package.json; Vite **6.4.3**;
+- preservar Node 24 global dos demais projetos;
 - Docker ativo para a stack Supabase local;
 - Supabase CLI disponível por `npx`;
 - acesso apenas às variáveis públicas necessárias ao frontend.
+
+## Retomada Windows
+
+```powershell
+cd C:\Users\Tulius\Documents\github\hc20anos
+$PastaNode = Join-Path $env:LOCALAPPDATA 'NodePortatil\node-v22.23.2-win-x64'
+$env:Path = "$PastaNode;$env:Path"
+node --version
+npm.cmd --version
+git status --short --branch
+git fetch origin
+git rev-list --left-right --count main...origin/main
+npm.cmd run audit:reproducibility
+```
+
+Preservar .codex/config.toml, .env.local e trabalho local. Não usar reset --hard/clean. npm ci somente se necessário. Governança vigente: execução somente por conectores, sem Actions, reativação, deploy, migrations/repair ou operações reais (pagamentos, reembolsos, check-in, notificações, escrita de dados). Procedimentos executáveis são referência para janela autorizada e ambiente isolado.
 
 ## Instalação
 

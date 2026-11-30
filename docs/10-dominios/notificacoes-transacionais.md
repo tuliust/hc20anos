@@ -77,3 +77,7 @@ Payloads devem conter apenas os dados necessários à mensagem. Não incluir tok
 ## Operação
 
 Consulte o runbook [`../40-runbooks/notificacoes.md`](../40-runbooks/notificacoes.md).
+
+## Decisão de canal e conclusão do job
+
+A migration `20260922030105_remove_whatsapp_integration.sql` removeu deliberadamente a integração automatizada WhatsApp/Meta; o worker atual usa Resend, sem implementação WhatsApp. Não reativar a integração com base em documentos de 20–21/09. Aceitação do provedor não equivale à conclusão do job: verificar resposta, identificador, persistência e conclusão. Validar falhas simuladas e concorrência; diante de estado ambíguo, reconciliar antes de reenviar. Governança vigente: execução somente por conectores, sem Actions, reativação, deploy, migrations/repair ou operações reais (pagamentos, reembolsos, check-in, notificações, escrita de dados). Procedimentos executáveis são referência para janela autorizada e ambiente isolado.

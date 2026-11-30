@@ -50,3 +50,7 @@ Documentos de domínio explicam intenção e regras. Eles não substituem:
 - evidência de execução dos runbooks.
 
 Em caso de divergência, aplicar a precedência definida em [`../00-visao-geral/fontes-de-verdade.md`](../00-visao-geral/fontes-de-verdade.md).
+
+## Mutirão de contatos
+
+[Contrato /buscar](mutirao-contatos.md): contribuição pública minimizada e gestão privada, reconciliadas com a migration de 27/09.

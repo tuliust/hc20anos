@@ -27,17 +27,11 @@ O catálogo vigente é derivado do banco, por RPC e estruturas do lote ativo. No
 
 O frontend pode normalizar e agrupar a resposta para apresentação, mas não pode inventar preços nem decidir qual lote está vigente.
 
-## Modelo comercial vigente
+## Modelo comercial — decisão de setembro, não oferta atual
 
-A migration do modelo de três produtos consolida:
+O modelo de três produtos de 26/07 foi sucedido pelo lote `single` e produto comercial `simple` (Ingresso), introduzidos pelas migrations `20260916032403_production_readiness_single_ticket_20260916.sql` e `20260916032738_fix_single_ticket_checkout_price_20260916.sql`. As RPCs de catálogo filtram o produto simple; preços por participante são calculados no servidor. Na configuração histórica de setembro: adulto/cônjuge R$ 120, criança até 8 anos gratuita, 9–12 R$ 60, 13+ integral. Não tratar valores, datas ou vendas de setembro como oferta atual. Conferir migrations posteriores, catálogo efetivo e elegibilidade antes de operar. Outros produtos/pacotes são compatibilidade histórica; tipo de participante externo não implica produto separado.
 
-| Código | Produto | Composição principal |
-|---|---|---|
-| `simple` | Individual | um ex-aluno pré-cadastrado e vinculado à conta |
-| `family_full` | Família | ex-aluno, cônjuge e um ou mais filhos |
-| `external_guest` | Convidado | um adulto que não é ex-aluno |
-
-Produtos e estruturas legadas podem permanecer no banco por compatibilidade, mas não devem aparecer como opções públicas quando estiverem fechados ou fora do modelo vigente.
+A fonte de verdade comercial é o banco e as regras da RPC de checkout; nunca confiar em preço do navegador.
 
 ## Lotes
 

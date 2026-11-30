@@ -18,6 +18,8 @@ Diagnosticar e reprocessar jobs de e-mail sem duplicar mensagens nem alterar o e
 
 O HC 20 Anos utiliza **somente e-mail transacional**. Não existe integração automatizada de WhatsApp/Meta no runtime.
 
+Governança vigente: execução somente por conectores, sem Actions, reativação, deploy, migrations/repair ou operações reais (pagamentos, reembolsos, check-in, notificações, escrita de dados). Procedimentos executáveis são referência para janela autorizada e ambiente isolado.
+
 ## Quando executar
 
 - pagamento foi aprovado, mas nenhum e-mail chegou;
