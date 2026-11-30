@@ -25,6 +25,6 @@ npm.cmd run audit:reproducibility
 
 [Produto](docs/00-visao-geral/produto.md) · [Arquitetura](docs/00-visao-geral/arquitetura.md) · [Design](docs/DESIGN_SYSTEM.md) · [Domínios](docs/10-dominios/README.md) · [Contratos gerados](docs/30-contratos/README.md) · [Operação](docs/40-runbooks/README.md) · [Roadmap](docs/ROADMAP.md) · [Governança](docs/50-governanca/politica-de-documentacao.md) · [Histórico](docs/historico/README.md).
 
-**Governança vigente:** somente conectores; não acionar Actions, reativar executores, alterar ambiente, publicar, executar migrations/repair, cobrar, reembolsar, transferir, emitir ingresso, registrar check-in ou enviar comunicação real durante revisão documental. Procedimentos de execução são referências para janela autorizada e ambiente isolado.
+**Governança da Frente 01 (30/11/2026):** consolidar documentação antes da execução técnica ordinária; usar conectores e VS Code manual quando necessário, sem depender de Codex. Não acionar CI/deploy, reativar banco, executar migrations/repair, cobrar, reembolsar, transferir, emitir ingresso, registrar check-in ou enviar comunicação real apenas para documentação. Procedimentos de execução são referências para janela autorizada e ambiente isolado; conferir gates vigentes antes de operar.
 
 Não alterar contratos generated manualmente, migrations históricas, tag v1.0.0, branches ou produção apenas para concluir documentação. [Instruções para agentes](guidelines/Guidelines.md) e [auditoria](AUDITORIA_E_MAPA.md).

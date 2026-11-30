@@ -13,7 +13,7 @@ source_files:
 
 # Documentação canônica — EVENTOHC
 
-Revisão editorial 30/11/2026. Estado de produto versionado: evento cancelado em 25/09, vendas encerradas, comunidade/acervo permanente. Fluxos financeiros são históricos e de conciliação; não reabrir vendas. Contribuições de fotos/memórias/enquetes válidas têm publicação direta desde 26/09, comentários desde 29/09, sem abolir autorização, privacidade e moderação posterior. Preserva contratos especializados e paths exigidos por geradores e audit:docs. A hierarquia identifica uma fonte responsável por assunto; o [índice técnico detalhado](index.md) é referência de inventário. **Governança vigente:** somente conectores; não acionar Actions, reativar executores, alterar ambiente, publicar, executar migrations/repair, cobrar, reembolsar, transferir, emitir ingresso, registrar check-in ou enviar comunicação real durante revisão documental. Procedimentos de execução são referências para janela autorizada e ambiente isolado.
+Revisão editorial 30/11/2026. Estado de produto versionado: evento cancelado em 25/09, vendas encerradas, comunidade/acervo permanente. Fluxos financeiros são históricos e de conciliação; não reabrir vendas. Contribuições de fotos/memórias/enquetes válidas têm publicação direta desde 26/09, comentários desde 29/09, sem abolir autorização, privacidade e moderação posterior. Preserva contratos especializados e paths exigidos por geradores e audit:docs. A hierarquia identifica uma fonte responsável por assunto; o [índice técnico detalhado](index.md) é referência de inventário. **Governança da Frente 01 (30/11/2026):** consolidar documentação antes da execução técnica ordinária; usar conectores e VS Code manual quando necessário, sem depender de Codex. Não acionar CI/deploy, reativar banco, executar migrations/repair, cobrar, reembolsar, transferir, emitir ingresso, registrar check-in ou enviar comunicação real apenas para documentação. Procedimentos de execução são referências para janela autorizada e ambiente isolado; conferir gates vigentes antes de operar.
 
 | Tema | Fonte responsável |
 |---|---|
@@ -33,3 +33,15 @@ Revisão editorial 30/11/2026. Estado de produto versionado: evento cancelado em
 ## Governança
 
 [Política](50-governanca/politica-de-documentacao.md) e [processo](50-governanca/processo-de-atualizacao.md): canonical, generated, draft, historical, deprecated. Não promover draft por leitura estática. [Histórico](historico/README.md) preserva originais por blob, incluindo continuidade e preparação. Arquivos .original são cópias binárias, não páginas ativas. [Auditoria](../AUDITORIA_E_MAPA.md) documenta escopo e limitações. Planilha PROJETOS 2027 é fonte viva de ações/riscos/testes; HC-014 prepara documentação, HC-015 integra e HC-016 publica.
+
+## Instruções permanentes para novos chats
+
+Começar por este índice e o contrato do domínio afetado. Confirmar repositório, ref, SHA, estado local e ambiente, sem imprimir credenciais. Decisões aprovadas definem requisitos; código versionado demonstra implementação; catálogo efetivo do banco e deployment exigem verificação independente. Classificar requisito, hipótese, implementação, relato, teste sintético, runtime e homologação. O evento de setembro está cancelado e vendas encerradas; preservar acervo e comunidade, privacidade e moderação. Não reabrir vendas, reembolsos, notificações ou transações por inferência. Preservar tag v1.0.0, toolchain local e arquivos gerados: atualizar a fonte e regenerar quando autorizado, nunca editar generated manualmente. Consultar a gestão privada por IDs; não incluir dados pessoais, segredos ou riscos inéditos na documentação pública.
+
+### Abertura de frente
+
+> Frente: [objetivo]. Ler este índice, domínio, contratos e runbooks pertinentes. Delimitar fonte, SHA, escopo, divergências, riscos, critérios de aceite e autorização. Manter decisões de cancelamento e integridade financeira.
+
+### Encerramento de frente
+
+> Conferir diff, evidências e testes realmente executados, atualizar documentos responsáveis e roadmap, preservar originais e decisões históricas. Separar preparação documental, adoção na main, publicação e homologação. Registrar pendências, riscos e próxima ação na gestão oficial. Não criar novo guia mestre redundante.

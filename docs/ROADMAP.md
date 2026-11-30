@@ -30,6 +30,6 @@ Fotografia de trabalho 30/11/2026; planilha central é controle vivo. Não confu
 - Reivindicação, externo, avatar, contatos, moderação, mapa e consentimento; verificar escopo de cada papel. Revisar catálogo, CMS e noindex antes de divulgar novo evento.
 - Validar backup/restauração, RLS/grants, dependências e configuração sem expor chaves; contratos gerados não equivalem ao banco remoto.
 
-**Governança vigente:** somente conectores; não acionar Actions, reativar executores, alterar ambiente, publicar, executar migrations/repair, cobrar, reembolsar, transferir, emitir ingresso, registrar check-in ou enviar comunicação real durante revisão documental. Procedimentos de execução são referências para janela autorizada e ambiente isolado.
+**Governança da Frente 01 (30/11/2026):** consolidar documentação antes da execução técnica ordinária; usar conectores e VS Code manual quando necessário, sem depender de Codex. Não acionar CI/deploy, reativar banco, executar migrations/repair, cobrar, reembolsar, transferir, emitir ingresso, registrar check-in ou enviar comunicação real apenas para documentação. Procedimentos de execução são referências para janela autorizada e ambiente isolado; conferir gates vigentes antes de operar.
 
 [Histórico](historico/README.md), [runbooks](40-runbooks/README.md), [continuidade](00-visao-geral/continuidade.md).
