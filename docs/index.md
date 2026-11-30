@@ -14,7 +14,9 @@ source_files:
   - .github/workflows/database-migrations.yml
 ---
 
-# Documentação canônica — HC 20 Anos
+# Catálogo técnico e inventário — HC 20 Anos
+
+**Entrada principal:** [README documental](README.md). Revisão de novembro: [continuidade](00-visao-geral/continuidade.md), [mutirão](10-dominios/mutirao-contatos.md), [roadmap](ROADMAP.md), [histórico](historico/README.md). Estados de setembro e metadados antigos abaixo são evidência histórica; não presumir vigência de catálogo, execução de Actions, WhatsApp ou produção. **Governança vigente:** somente conectores; não acionar Actions, reativar executores, alterar ambiente, publicar, executar migrations/repair, cobrar, reembolsar, transferir, emitir ingresso, registrar check-in ou enviar comunicação real durante revisão documental. Procedimentos de execução são referências para janela autorizada e ambiente isolado.
 
 Este é o portal de referência técnica, funcional e operacional do projeto **HC 20 Anos**.
 

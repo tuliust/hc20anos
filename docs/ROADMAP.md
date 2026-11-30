@@ -1,60 +1,35 @@
 ---
-status: historical
+status: canonical
 owner: tuliust
-last_verified: 2026-07-26
-last_verified_commit: e4e1ee05fb0bf76934fac903740fbf6fea98dc8c
-period: fase inicial do projeto
-superseded_by:
-  - docs/00-visao-geral/produto.md
-  - docs/index.md
+last_verified: 2026-11-30
+last_verified_commit: a4bb641788b7fcf018058a4c4453d6f0f4814f0c
+source_files:
+  - docs/30-contratos/release-readiness-pos-v1.0.0.md
+  - docs/40-runbooks/checklist-homologacao-final.md
 ---
 
-# Roadmap — registro histórico da fase inicial
+# Roadmap — EVENTOHC / PROJETOS 2027
 
-> [!WARNING]
-> Este documento preserva o planejamento inicial do produto. Não representa o estado atual nem o backlog vigente. Algumas funcionalidades listadas como futuras, incluindo Mercado Pago e e-mails transacionais, já possuem implementação no repositório.
->
-> Para compreender o produto vigente, consulte [`00-visao-geral/produto.md`](./00-visao-geral/produto.md). O trabalho de documentação e reconciliação está organizado no Epic #41.
+Fotografia de trabalho 30/11/2026; planilha central é controle vivo. Não confundir implementação, release, leitura local e documentação com homologação. O evento de setembro é passado; não inferir novo evento ou venda aberta.
 
-## MVP planejado
+| Ação | Gate |
+|---|---|
+| HC-001/003/004/005/006 | acesso, dependências, schema, RLS, Vercel; HC-004/005 bloqueadas na planilha |
+| HC-007/008/009 | mapear fluxos e fontes, classificar riscos |
+| HC-010 | backup restaurável banco/Auth/Storage/config; Git não é backup de dados |
+| HC-011/012 | correções comprovadas e autorizadas |
+| HC-013/021/022 | build e testes isolados, financeiro e operação sem transação ou notificação real |
+| HC-014 | preparação documental e preservação histórica |
+| HC-015/016 | CI aprovada, revisão, merge e publicação controlados; rollback e domínios |
+| HC-017/018/019/020 | limpeza após aceite, sincronização local, backup definitivo e encerramento |
 
-- Landing page.
-- Ingressos.
-- Checkout visual.
-- Supabase.
-- Admin.
-- Base de ex-alunos.
-- Mural de fotos.
-- Reivindicação de perfil.
-- Check-in.
+## Homologação funcional
 
-## Fase 2 planejada
+- Check-in físico, reuso, contingência câmera/rede e busca autorizada em cenário isolado; iPhone/Safari e Android/Chrome.
+- Checkout, webhook, idempotência, valor autoritativo, expiração, QR, transferência, cancelamento, reembolso, worker e entrega; sandbox/fixtures. Sem cobrança ou notificação real. Não reativar WhatsApp removido.
+- Reivindicação, externo, avatar, contatos, moderação, mapa e consentimento; verificar escopo de cada papel. Revisar catálogo, CMS e noindex antes de divulgar novo evento.
+- Validar backup/restauração, RLS/grants, dependências e configuração sem expor chaves; contratos gerados não equivalem ao banco remoto.
 
-- Curtidas.
-- Comentários.
-- Memórias.
-- Enquetes.
-- Mapa/lista “Onde a turma está hoje”.
-- Convite compartilhável.
-- Meu ingresso real.
+**Governança vigente:** somente conectores; não acionar Actions, reativar executores, alterar ambiente, publicar, executar migrations/repair, cobrar, reembolsar, transferir, emitir ingresso, registrar check-in ou enviar comunicação real durante revisão documental. Procedimentos de execução são referências para janela autorizada e ambiente isolado.
 
-## Fase 3 planejada
-
-- Mercado Pago real.
-- E-mails transacionais.
-- e-mail.
-- Relatórios avançados.
-- Múltiplos eventos.
-- Produto reutilizável para reencontros.
-
-## Fora do escopo declarado na época
-
-- Rede social completa.
-- Chat entre ex-alunos.
-- Reconhecimento facial.
-- App mobile nativo.
-- Pagamento real sem credenciais/back-end seguro.
-
-## Uso permitido
-
-Este arquivo pode ser usado para reconstruir a evolução do escopo e comparar intenção inicial com o produto atual. Ele não deve ser usado para decidir se uma funcionalidade está implementada, ativa, segura ou pronta para produção.
+[Histórico](historico/README.md), [runbooks](40-runbooks/README.md), [continuidade](00-visao-geral/continuidade.md).

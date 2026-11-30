@@ -1,9 +1,10 @@
-# Índice da consolidação documental
+---
+status: deprecated
+owner: tuliust
+last_verified: 2026-11-30
+last_verified_commit: a4bb641788b7fcf018058a4c4453d6f0f4814f0c
+---
 
-Esta área contém candidatos de documentação preparados em branch isolada a partir de `main`, em 29/11/2026. Os documentos descrevem o escopo e os limites verificados; não substituem registros técnicos especializados nem status oficiais do checklist.
+# Preparação documental — referência substituída
 
-- [Guia canônico candidato](GUIA_CANONICO.md)
-- [Roadmap documental](ROADMAP.md)
-- [Mapa de correspondência e preservação](MAPA_CORRESPONDENCIA.md)
-
-**Status:** candidato para revisão. Não integrado à `main`. Originais, ADRs, contratos, relatórios e runbooks existentes permanecem em seus caminhos originais.
+[README documental](../README.md) e [auditoria e mapa](../../AUDITORIA_E_MAPA.md) substituem este índice. Original preservado.

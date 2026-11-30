@@ -59,3 +59,10 @@ or initiating processes. They communicate interactivity and should have clear, a
   * Visual Style : Text-only with no border, using primary color
   * Usage : For actions that should be available but not emphasized
 -->
+
+
+## EVENTOHC — instruções permanentes
+
+Ler docs/README.md e domínio responsável. Código, migrations finais, configuração observada e testes prevalecem sobre snapshots antigos. Manter paths e metadados dos generated; não editar artefato gerado. Catálogo de julho foi sucedido pelo lote único de setembro; conferir catálogo real. /buscar permite colaboração pública minimizada, não acesso livre a contatos. WhatsApp automatizado removido; não reativar. Node 22.23.2/npm 10.9.8 no projeto, sem substituir global. **Governança vigente:** somente conectores; não acionar Actions, reativar executores, alterar ambiente, publicar, executar migrations/repair, cobrar, reembolsar, transferir, emitir ingresso, registrar check-in ou enviar comunicação real durante revisão documental. Procedimentos de execução são referências para janela autorizada e ambiente isolado.
+
+Atualizar documento responsável, testes, risco/rollback e registro; não recriar guia mestre por rodada. HC-014 prepara, HC-015 integra, HC-016 publica. Não afirmar homologação de runtime por leitura documental.
