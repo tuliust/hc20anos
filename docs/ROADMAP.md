@@ -10,7 +10,7 @@ source_files:
 
 # Roadmap — EVENTOHC / PROJETOS 2027
 
-Fotografia de trabalho 30/11/2026; planilha central é controle vivo. Não confundir implementação, release, leitura local e documentação com homologação. O evento de setembro é passado; não inferir novo evento ou venda aberta.
+Fotografia de trabalho 30/11/2026; planilha central é controle vivo. Não confundir implementação, release, leitura local e documentação com homologação. O evento de setembro foi cancelado na configuração versionada em 25/09; vendas encerradas e comunidade/acervo permanente. Não inferir novo evento, venda aberta ou autorização para reembolso real.
 
 | Ação | Gate |
 |---|---|

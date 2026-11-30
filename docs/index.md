@@ -36,9 +36,11 @@ Documentos `canonical` descrevem regras humanas vigentes. Arquivos `generated` r
 10. [`50-governanca/processo-de-atualizacao.md`](./50-governanca/processo-de-atualizacao.md) — fluxo de atualização e validação.
 11. [`archive/README.md`](./archive/README.md) — classificação dos registros históricos.
 
-## Estado operacional atual
+## Estado operacional e snapshots históricos
 
-O snapshot vigente de implementação, produção e homologação está em [`30-contratos/estado-operacional-2026-09-20.md`](./30-contratos/estado-operacional-2026-09-20.md). Ele registra a proteção da `main`, o `PR gate` obrigatório, a reconciliação das migrations, os pedidos/ingressos/notificações observados e as homologações ainda pendentes.
+O evento foi cancelado em 25/09 na configuração versionada, vendas encerradas, comunidade/acervo permanente. Consulte [continuidade](00-visao-geral/continuidade.md) e [CMS](10-dominios/evento-e-cms.md). Os snapshots de release anteriores não autorizam operação real.
+
+O snapshot histórico de 20/09 de implementação, produção e homologação está em [`30-contratos/estado-operacional-2026-09-20.md`](./30-contratos/estado-operacional-2026-09-20.md). Ele registra a proteção da `main`, o `PR gate` obrigatório, a reconciliação das migrations, os pedidos/ingressos/notificações observados e as homologações ainda pendentes.
 
 A primeira rodada incremental dos Supabase Advisors está registrada em [`30-contratos/advisors-2026-09-20.md`](./30-contratos/advisors-2026-09-20.md), incluindo métricas antes/depois, exceções públicas deliberadas e próximas rodadas.
 
@@ -130,7 +132,7 @@ A redação está concluída. Falta executar, registrar evidências e promover i
 | Documento | Estado | Condição para promoção |
 |---|---|---|
 | [`DESIGN_SYSTEM.md`](./DESIGN_SYSTEM.md) | `draft` | revisão visual, acessibilidade e breakpoints |
-| [`DESIGN_TOKENS.md`](./DESIGN_TOKENS.md) | `draft` | comparação com CSS, classes e componentes reais |
+| [`DESIGN_TOKENS.md`](./DESIGN_TOKENS.md) | `deprecated` | incorporado ao Design System |
 
 ## Reconciliação histórica
 
@@ -153,7 +155,7 @@ A classificação completa está em [`archive/README.md`](./archive/README.md). 
 - workflow `Static contract generation`;
 - workflow `Database migration safety`;
 - checks de drift para contratos estáticos, rotas e banco;
-- publicação automática das baselines em `main`;
+- publicação automática das baselines em `main` (mecanismo versionado; execução suspensa pela governança atual);
 - `CODEOWNERS`;
 - template de PR com impacto documental;
 - processo de atualização;

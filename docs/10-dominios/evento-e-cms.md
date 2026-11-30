@@ -43,7 +43,7 @@ O registro de evento concentra identidade e configuração operacional, incluind
 - políticas de acompanhante e reembolso;
 - configuração de acervo pós-evento.
 
-As páginas públicas devem consumir o evento publicado. Registros em `draft`, cancelados ou incompletos não devem ser apresentados como evento vigente.
+As páginas públicas não devem apresentar evento cancelado como oferta ativa. A migration `20260925125143_cancelled_event_community_site.sql` definiu cancelamento e vendas encerradas, preservando o domínio comercial para auditoria/reembolso; a Home passou a comunidade/acervo permanente. FAQ comerciais antigas foram ocultadas e enquetes ligadas à festa arquivadas. A migration `20260925152656_restore_non_event_home_sections.sql` preserva seções não comerciais. Não reativar vendas nem remover histórico; ausência de lote aberto é esperada no estado cancelado. Confirmar configuração remota antes de alteração.
 
 ### Conteúdo editorial
 
@@ -143,9 +143,9 @@ A auditoria estrita procura regressões que reintroduzam conteúdo demonstrativo
 
 Verificar:
 
-1. se existe evento publicado;
+1. se a configuração do evento/comunidade é consistente com o estado cancelado;
 2. se os blocos necessários foram persistidos;
-3. se o catálogo vigente está disponível;
+3. se a interface não exige lote aberto para conteúdo não comercial;
 4. se existem pessoas visíveis quando a página depende delas;
 5. se as policies permitem a leitura pública correta.
 

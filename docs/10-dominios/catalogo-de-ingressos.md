@@ -31,7 +31,7 @@ O frontend pode normalizar e agrupar a resposta para apresentação, mas não po
 
 O modelo de três produtos de 26/07 foi sucedido pelo lote `single` e produto comercial `simple` (Ingresso), introduzidos pelas migrations `20260916032403_production_readiness_single_ticket_20260916.sql` e `20260916032738_fix_single_ticket_checkout_price_20260916.sql`. As RPCs de catálogo filtram o produto simple; preços por participante são calculados no servidor. Na configuração histórica de setembro: adulto/cônjuge R$ 120, criança até 8 anos gratuita, 9–12 R$ 60, 13+ integral. Não tratar valores, datas ou vendas de setembro como oferta atual. Conferir migrations posteriores, catálogo efetivo e elegibilidade antes de operar. Outros produtos/pacotes são compatibilidade histórica; tipo de participante externo não implica produto separado.
 
-A fonte de verdade comercial é o banco e as regras da RPC de checkout; nunca confiar em preço do navegador.
+Em 25/09 a migration `20260925125143_cancelled_event_community_site.sql` definiu `event_status=cancelled` e `sales_status=closed`: **não há venda a reabrir** nesta revisão. O modelo de setembro é histórico e só pode ser testado em sandbox. A fonte de verdade comercial é o banco e as regras da RPC de checkout; nunca confiar em preço do navegador.
 
 ## Lotes
 
@@ -68,7 +68,7 @@ A resposta precisa permitir que home e página de ingressos apresentem a mesma c
 
 A normalização pode:
 
-- ordenar os três produtos;
+- ordenar somente as opções retornadas pelo catálogo;
 - adaptar valores nulos;
 - inferir código somente para compatibilidade controlada;
 - preparar texto de preço e metadados visuais.
@@ -106,27 +106,9 @@ O preço exibido no navegador é informativo. A autoridade financeira é a RPC `
 
 Consulte [`checkout-e-pagamentos.md`](./checkout-e-pagamentos.md).
 
-## Regras de composição
+## Regras de composição — histórico comercial
 
-### Individual
-
-- exige sessão autenticada;
-- exige ex-aluno pré-cadastrado e vinculado;
-- contém somente o participante ex-aluno.
-
-### Família
-
-- exige sessão autenticada;
-- exige um ex-aluno pré-cadastrado e vinculado;
-- exige um cônjuge;
-- exige pelo menos um filho;
-- filhos devem possuir os dados exigidos pelo contrato vigente.
-
-### Convidado
-
-- representa um participante adulto não ex-aluno;
-- exige os dados de identificação e contato definidos pelo checkout;
-- não deve reutilizar regras antigas de aprovação por patrocinador quando essas estruturas estiverem encerradas pelo modelo vigente.
+A configuração de 16–17/09 usa `simple` com participantes `alumni`, `spouse` e `child`, composição e preço calculados pela RPC. O registro externo vinculado pode comprar como titular e incluir acompanhantes conforme migration `20260917160137_external_checkout_companions_hc09.sql`; não reintroduzir aprovação legada por patrocinador nem tratar `external_guest` como produto separado. Exigir sessão e dados exigidos pela regra vigente, limite de cônjuge, data de nascimento válida de criança e consentimentos. Conferir RPC final e código em ambiente isolado; novas vendas estão encerradas.
 
 ## Erros esperados
 
@@ -135,8 +117,7 @@ Consulte [`checkout-e-pagamentos.md`](./checkout-e-pagamentos.md).
 - `unsupported_primary_product`;
 - `alumni_registration_required`;
 - `simple_package_invalid_composition`;
-- `family_full_invalid_composition`;
-- `external_guest_package_invalid_composition`;
+- códigos de composição de pacotes legados permanecem inventariados para compatibilidade, não são cenário comercial vigente;
 - erros de data ou maioridade de participante;
 - `extras_not_supported`, quando itens adicionais não fizerem parte do modelo vigente.
 
@@ -154,7 +135,7 @@ Cenários:
 
 - home e ingressos apresentam o mesmo lote;
 - preços coincidem;
-- somente três produtos vigentes aparecem;
+- nenhum produto é vendável quando vendas fechadas; no cenário sintético de lote único, apenas `simple` está disponível;
 - lote inativo não é selecionado;
 - ausência de lote produz estado explícito;
 - produto legado não inicia checkout;

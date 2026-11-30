@@ -38,7 +38,7 @@ Ele explica responsabilidades e limites. Os contratos exatos de tabelas, RPCs, p
 
 ## Produtos e preço
 
-O [catálogo de ingressos](catalogo-de-ingressos.md) governa lote único/produto simple introduzidos em setembro. Não duplicar preços; conferir estado remoto, elegibilidade e RPC antes de operação.
+O [catálogo de ingressos](catalogo-de-ingressos.md) governa lote único/produto simple introduzidos em setembro. Não duplicar preços; vendas encerradas pela configuração de cancelamento de 25/09. O fluxo abaixo é contrato de implementação histórica/QA sintético, não autorização para iniciar checkout real. Conferir estado remoto e RPC antes de intervenção.
 
 ## Visão do fluxo
 

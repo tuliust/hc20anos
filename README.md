@@ -1,6 +1,6 @@
 # HC 20 Anos — EVENTOHC
 
-Plataforma do reencontro de 20 anos da Turma 2006 do Colégio Henrique Castriciano: evento, comunidade, diretório, perfis, memória, ingressos, pagamentos e administração.
+Plataforma da Turma 2006 do Colégio Henrique Castriciano, originalmente criada para o reencontro de 20 anos. Após o cancelamento do evento em 25/09/2026, o produto foi convertido em comunidade e acervo permanente; o domínio financeiro permanece para histórico, auditoria e reembolsos. Novas vendas encerradas na configuração versionada.
 
 **Referência documental:** [docs/README.md](docs/README.md). O [índice técnico](docs/index.md) permanece catálogo detalhado de contratos e runbooks, não segundo guia mestre.
 

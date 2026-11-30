@@ -72,15 +72,9 @@ Frontend autenticado
 
 A consulta de acompanhamento usa `public_token`, não o UUID interno do pedido exposto como autoridade pública.
 
-## Produtos atuais
+## Produtos e ambiente de teste
 
-| Código | Composição esperada |
-|---|---|
-| `simple` | exatamente um ex-aluno pré-cadastrado e vinculado; |
-| `family_full` | ex-aluno, cônjuge e pelo menos um filho; |
-| `external_guest` | exatamente um convidado adulto. |
-
-O backend e o banco são a autoridade de preço e composição. O frontend não deve definir o valor final.
+A migration de 25/09 cancelou o evento e fechou vendas. A execução comercial real não está autorizada. Para reproduzir o modelo histórico em sandbox, usar lote único `single`, produto `simple`, participantes principal, cônjuge/adulto adicional e filhos conforme RPC, inclusive perfil externo elegível. Preço é calculado pelo backend; [catálogo](../10-dominios/catalogo-de-ingressos.md) é a referência.
 
 ## Matriz mínima
 
@@ -89,9 +83,9 @@ O backend e o banco são a autoridade de preço e composição. O frontend não 
 | Sem sessão | chamar `/api/checkout-create` sem bearer token | `401 authentication_required`; |
 | Método inválido | usar método diferente de `POST` | `405 method_not_allowed`; |
 | Produto inválido | enviar código fora do catálogo | erro de validação, sem pedido aprovado; |
-| Composição individual inválida | adicionar acompanhante em `simple` | `simple_package_invalid_composition`; |
-| Família incompleta | omitir cônjuge ou filho | `family_full_invalid_composition`; |
-| Convidado menor | data de nascimento incompatível | erro etário; |
+| Composição inválida | fixture com tipo/quantidade de participante inválidos | erro conforme RPC final, sem pedido aprovado; |
+| Criança sem data válida | fixture sem nascimento ou data inválida | erro de validação; |
+| Vendas fechadas | cenário sintético cancelado | checkout rejeitado, sem criar preferência; |
 | Sem lote ativo | fechar ou remover lote no ambiente controlado | `no_active_lot`; |
 | Idempotência | repetir a mesma chave com preferência ativa | mesma preferência reutilizada; |
 | Preferência de teste | checkout válido | `checkout_url` proveniente de `sandbox_init_point`; |
@@ -104,7 +98,7 @@ O backend e o banco são a autoridade de preço e composição. O frontend não 
 | Falha temporária | indisponibilidade controlada de dependência | status de erro que permita retentativa; |
 | E-mail configurado | processar job de aprovação | provider registra envio; |
 | E-mail sem configuração | executar worker em ambiente controlado | job falha de forma rastreável, sem quebrar pagamento; |
-| Smoke real controlado | após ativar produção, efetuar uma compra real identificada | `payment_events` recebido, pedido `approved`, `paid_at` preenchido, ticket/QR emitido e área do comprador atualizada; |
+| Smoke financeiro integrado | apenas sandbox/fixtures autorizadas | conciliação, emissão e idempotência sem efeitos reais; |
 
 ## Verificações do pedido
 

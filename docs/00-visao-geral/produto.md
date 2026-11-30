@@ -52,13 +52,7 @@ O sistema reúne experiência pública, relacionamento entre ex-alunos, gestão 
 
 ### Ingressos e pagamentos
 
-O modelo comercial vigente possui três produtos públicos:
-
-- **Individual**: exclusivo para ex-aluno pré-cadastrado e vinculado à conta.
-- **Família**: ex-aluno pré-cadastrado, um cônjuge e um ou mais filhos, respeitando o limite operacional do pedido.
-- **Convidado**: ingresso individual para participante adulto que não é ex-aluno.
-
-O preço e a disponibilidade são determinados pelo lote vigente no banco. O frontend não deve manter preços canônicos próprios.
+A configuração versionada de 25/09/2026 encerrou novas vendas após cancelamento do reencontro. O produto passou a comunidade/acervo permanente; pedidos, ingressos e pagamentos são mantidos para histórico, prestação de contas e reembolsos. O modelo comercial anterior de três produtos já havia sido sucedido por lote único e código `simple` em 16/09; não apresentar nenhum modelo como venda atual. [Catálogo](../10-dominios/catalogo-de-ingressos.md) e [CMS](../10-dominios/evento-e-cms.md) governam a configuração; o frontend não mantém preços canônicos próprios.
 
 ### Conteúdo e comunidade
 
@@ -69,7 +63,7 @@ O preço e a disponibilidade são determinados pelo lote vigente no banco. O fro
 - Enquetes e resultados.
 - Solicitações de remoção e disputas de perfil.
 
-### Operação do evento
+### Operação histórica e auditoria
 
 - Consulta operacional de ingressos.
 - Leitura de QR Code e busca textual.
@@ -105,4 +99,4 @@ Uma capacidade só deve ser descrita como vigente quando estiver sustentada por 
 - operação documentada e confirmada em ambiente apropriado.
 ## Direção de produto consolidada
 
-Reencontro, memória, pertencimento e operação coexistem; não reduzir a experiência a checkout. Narrativa 2004 → 2005 → 2006 → 2016 → 2026, “20 anos depois — aqui estamos”; identidade nostálgica, elegante, institucional e contemporânea. Mobile-first em perfil, contatos, foto, enquetes, compra e QR. O evento de setembro é histórico nesta revisão; não divulgar data, local, valores, vendas abertas ou capacidade física sem confirmar CMS e catálogo atuais. Modelos antigos não prevalecem sobre lote único de setembro. [Catálogo](../10-dominios/catalogo-de-ingressos.md), [mutirão](../10-dominios/mutirao-contatos.md), [design](../DESIGN_SYSTEM.md).
+Reencontro, memória, pertencimento e operação coexistem; não reduzir a experiência a checkout. Narrativa 2004 → 2005 → 2006 → 2016 → 2026, “20 anos depois — aqui estamos”; identidade nostálgica, elegante, institucional e contemporânea. Mobile-first em perfil, contatos, foto, enquetes, compra e QR. O evento foi cancelado na configuração versionada de 25/09; não reabrir vendas nem divulgar data, local, valores ou capacidade como oferta atual. Preservar a comunidade e o acervo. Modelos antigos não prevalecem sobre lote único de setembro. [Catálogo](../10-dominios/catalogo-de-ingressos.md), [mutirão](../10-dominios/mutirao-contatos.md), [design](../DESIGN_SYSTEM.md).
