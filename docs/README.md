@@ -45,3 +45,7 @@ Começar por este índice e o contrato do domínio afetado. Confirmar repositór
 ### Encerramento de frente
 
 > Conferir diff, evidências e testes realmente executados, atualizar documentos responsáveis e roadmap, preservar originais e decisões históricas. Separar preparação documental, adoção na main, publicação e homologação. Registrar pendências, riscos e próxima ação na gestão oficial. Não criar novo guia mestre redundante.
+
+## Integração documental sem publicação — 30/11/2026
+
+A regra temporária `git.deploymentEnabled.main: false` em `vercel.json` prepara a adoção documental na main sem deployment automático, seguindo a mesma estratégia dos demais projetos vinculados. Remover apenas essa entrada na próxima release técnica autorizada, após QA, rollback e revisão dos gatilhos. Preservar a proteção da main e o check obrigatório `PR gate`; não forjar status, reduzir requisitos ou acionar workflows de produção, pagamentos, notificações, migrations ou recuperação para fins documentais. O PR gate exige resultado efetivo no SHA candidato. Antes do merge conferir o status e o mecanismo de não publicação; usar mensagem de merge com `[skip ci]` para evitar workflows automáticos de push e conferir os resultados após integração. A adoção documental não autoriza homologação nem reativação de recursos.

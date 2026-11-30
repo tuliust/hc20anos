@@ -7,7 +7,8 @@
   ],
   "git": {
     "deploymentEnabled": {
-      "docs/consolidacao-projetos-2027-2026-11-29": false
+      "docs/consolidacao-projetos-2027-2026-11-29": false,
+      "main": false
     }
   }
 }
