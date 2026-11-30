@@ -175,3 +175,7 @@ O estado de pessoa pode incluir condições como não reivindicada, reivindicada
 - `src/lib/database.types.ts` precisa ser regenerado após replay integral das migrations.
 - Parte das regras ainda está distribuída entre `App.tsx`, serviços, transforms e enhancements.
 - A matriz final de policies de leitura e edição será produzida nos contratos gerados.
+
+## Regras de minimização e identidade de 29/09
+
+As migrations de 29/09 restringem projeção de public_people_directory e SELECT anônimo de people por coluna; a view de bios possui acesso mínimo a colunas e RLS continua governando visibilidade. Não usar leitura ampla de `people` como fallback. Escrita de identidade do perfil é protegida por grants de coluna e trigger; não alterar vínculo, pessoa ou campos de identidade pela atualização comum de perfil. Reivindicações/disputas devem seguir RPC administrativa transacional. Perfil externo permanece sujeito às regras de privacidade e elegibilidade, não automaticamente no diretório de ex-alunos. Validar políticas efetivas por papel quando o Supabase estiver acessível; não considerar migration versionada como prova remota.

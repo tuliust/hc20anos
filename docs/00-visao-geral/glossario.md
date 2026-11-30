@@ -55,11 +55,7 @@ Termo de apresentação que pode depender de status de perfil, intenção, priva
 
 Categoria comercial persistida em `ticket_types` e identificada por `product_code`.
 
-Produtos públicos vigentes:
-
-- `simple` — Individual;
-- `family_full` — Família;
-- `external_guest` — Convidado.
+Histórico comercial: `simple`, `family_full` e `external_guest` eram produtos de julho; o modelo de 16/09 passou a lote único e `simple`. Tipo de participante não é código de produto. Em 25/09 o evento foi cancelado e as vendas encerradas na configuração versionada. Ver [catálogo](../10-dominios/catalogo-de-ingressos.md).
 
 ### Lote
 

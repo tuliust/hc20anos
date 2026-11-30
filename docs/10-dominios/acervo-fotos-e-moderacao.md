@@ -60,7 +60,7 @@ O upload deve ocorrer somente depois de:
 2. confirmar o evento ou contexto de destino;
 3. registrar a autorização exigida;
 4. gerar caminho de Storage que não permita sobrescrever arquivo de outro usuário;
-5. criar o registro de foto com estado não público até a moderação, quando aplicável.
+5. criar o registro de foto conforme validação e autorização; a migration de 26/09 publica novas contribuições imediatamente, mantendo proteção de upload e regras de ocultação/remoção.
 
 O frontend não deve considerar o upload concluído apenas porque o arquivo foi enviado. Arquivo e registro precisam permanecer consistentes.
 
@@ -81,14 +81,9 @@ O modelo histórico utiliza estados como:
 
 A leitura pública deve retornar apenas imagens aprovadas e não removidas. O schema gerado é a autoridade final para enums e transições permitidas.
 
-## Fluxo de moderação
+## Fluxo de publicação e moderação
 
-1. Foto é enviada e registrada.
-2. A equipe autorizada revisa imagem, contexto e autorização.
-3. A decisão é registrada com responsável e timestamp.
-4. A aprovação libera a leitura pública.
-5. Rejeição mantém o arquivo fora do mural.
-6. Remoção posterior retira a imagem da experiência pública e preserva a trilha necessária.
+A migration `20260926231338_publish_community_contributions_without_moderation.sql` determina publicação imediata de fotos e memórias, sem fila de aprovação manual para novas contribuições. Validar registro, autorização, arquivo e contexto; somente estados permitidos aparecem publicamente. Moderadores mantêm ocultação/rejeição e trilha quando aplicáveis; marcações e solicitações de remoção preservam seus fluxos. A migration de 29/09 publica comentários autenticados diretamente em fotos aprovadas, mantendo rate limit. Não confundir publicação direta com ausência de controle de privacidade ou moderação posterior.
 
 ## Destaques e acervo pós-evento
 
@@ -165,7 +160,7 @@ A execução comprova, com fixtures HTTP isoladas:
 - novo comentário publicado diretamente como `approved` e recarregado na interface;
 - nova marcação persistida como `pending` para pessoa elegível;
 - solicitação de remoção com motivo e identidade autenticada;
-- publicação direta restrita aos comentários; marcações e remoções mantêm seus fluxos próprios.
+- comentários são publicados diretamente; fotos/memórias também têm publicação direta desde 26/09; marcações e remoções mantêm fluxos próprios.
 
 ### Moderação editorial
 
@@ -185,7 +180,7 @@ Esses testes não substituem Storage real, RLS, grants, antivírus, inspeção d
 ## Testes mínimos
 
 - upload inválido é rejeitado;
-- foto pendente não aparece publicamente;
+- contribuição válida é publicada diretamente conforme a regra de 26/09; foto legada pendente/oculta/rejeitada não aparece publicamente;
 - foto aprovada aparece uma única vez;
 - foto removida desaparece de mural e destaques;
 - pessoa invisível não é exposta por marcação;

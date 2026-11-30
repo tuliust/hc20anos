@@ -158,3 +158,7 @@ O build também executa verificação específica do bundle de reivindicação.
 - O fluxo depende de transforms de build e de trechos concentrados em `App.tsx`.
 - O inventário automático das RPCs, policies e estados ainda não foi gerado.
 - A lógica deve ser modularizada para reduzir substituições textuais no build.
+
+## Autoridade da revisão administrativa após 29/09
+
+`admin_moderate_profile_claim` e `admin_review_profile_claim_dispute` consolidam escritas de identidade com autenticação, autorização, estado ainda revisável, verificações de pessoa/usuário e prevenção de conflitos. A proteção de colunas de identidade do perfil impede alteração pelo fluxo comum. Não substituir RPC por atualização direta, não liberar grants amplos para contornar erro, não executar reivindicação real para validar. Testar aceitação, negação por papel, duplicidade, concorrência e idempotência em fixtures. Consulte [privacidade](pessoas-perfis-e-privacidade.md).

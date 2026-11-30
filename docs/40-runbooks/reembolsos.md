@@ -12,6 +12,8 @@ source_files:
 
 # Runbook — reembolsos
 
+**Escopo após cancelamento de 25/09:** o domínio comercial permanece para histórico/reembolsos. `admin_prepare_event_cancellation_refund` prepara reembolso integral auditável; não executa pagamento por si. Conciliação exige evidência do provedor e persistência. Nenhum reembolso real é autorizado por este runbook na governança vigente; simular somente em ambiente isolado.
+
 ## Objetivo
 
 Analisar, aprovar e processar reembolsos no Mercado Pago preservando idempotência, ingressos, participantes, inventário e auditoria.

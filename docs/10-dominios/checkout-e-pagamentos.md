@@ -36,17 +36,9 @@ Ele explica responsabilidades e limites. Os contratos exatos de tabelas, RPCs, p
 6. Operações críticas usam service role apenas em componentes server-side.
 7. Criação de pedido, preferência e aplicação de pagamento devem ser idempotentes.
 
-## Produtos comerciais vigentes
+## Produtos e preço
 
-O catálogo público atual é composto por três produtos:
-
-| Código | Nome funcional | Composição esperada |
-|---|---|---|
-| `simple` | Individual | Um ex-aluno pré-cadastrado e vinculado à conta. |
-| `family_full` | Família | Um ex-aluno, um cônjuge e pelo menos um filho. |
-| `external_guest` | Convidado | Um participante adulto que não é ex-aluno. |
-
-O backend ainda contém referências de compatibilidade a modelos anteriores, como `family_single_parent` e extras. Essas referências não transformam os modelos antigos em produtos vigentes. A autoridade comercial é a combinação entre migrations atuais, catálogo retornado pelo banco e validações da RPC `create_checkout_order`.
+O [catálogo de ingressos](catalogo-de-ingressos.md) governa lote único/produto simple introduzidos em setembro. Não duplicar preços; vendas encerradas pela configuração de cancelamento de 25/09. O fluxo abaixo é contrato de implementação histórica/QA sintético, não autorização para iniciar checkout real. Conferir estado remoto e RPC antes de intervenção.
 
 ## Visão do fluxo
 
@@ -298,3 +290,7 @@ Variáveis de notificações e reembolsos serão consolidadas no inventário ger
 - [`../50-governanca/politica-de-documentacao.md`](../50-governanca/politica-de-documentacao.md)
 - `supabase/tests/` para contratos SQL executáveis
 - `docs/PRODUCTION_QA.md` como checklist legado ainda em reconciliação
+
+## Homologação financeira e limites
+
+Separar pedido, titular, participante, ticket, pagamento e notificação. Webhook assinado e consulta ao provedor antecedem aplicação idempotente; retorno do navegador não comprova pagamento. Validar transferência e invalidação de QR anterior, reembolso e conciliação de inventário inclusive em falhas intermediárias. Testes sintéticos: sessão ausente, preço manipulado, repetição, expiração, webhook inválido/duplicado, valor divergente, falhas de reembolso, QR inválido/reutilizado. Evidência histórica não homologa nova execução. Governança vigente: execução somente por conectores, sem Actions, reativação, deploy, migrations/repair ou operações reais (pagamentos, reembolsos, check-in, notificações, escrita de dados). Procedimentos executáveis são referência para janela autorizada e ambiente isolado.

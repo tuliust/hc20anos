@@ -133,7 +133,7 @@ Informações esperadas:
 
 ## Consulta por token público
 
-`get_checkout_status_by_token` permite acompanhar o pedido a partir de um token público de alta entropia.
+`get_checkout_status_by_token` permite acompanhar o pedido a partir de token público de alta entropia. Desde a migration `20260927160000_narrow_public_checkout_status_response.sql`, seu retorno público é limitado a `payment_status` (text); não retornar valor, dados pessoais, ID interno, participantes ou QR por esse canal. Vendas encerradas após cancelamento; manter consulta para histórico e conciliação.
 
 O token:
 

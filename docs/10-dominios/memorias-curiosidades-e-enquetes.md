@@ -91,16 +91,14 @@ Estados vigentes:
 
 Somente conteúdo aprovado e não oculto aparece publicamente. O schema gerado é a autoridade final para estados e transições.
 
-Fluxo:
+Fluxo atual versionado em 26/09:
 
-1. usuário autenticado envia pela RPC `submit_memory`;
-2. a RPC aplica rate limiting e sanitização;
-3. o registro entra como `pending`;
-4. moderador revisa pela RPC central `moderate_content_item`;
-5. aprovação libera a exibição pela RPC pública mascarada;
-6. destaque editorial é aplicado separadamente;
-7. ocultação posterior remove a memória das páginas públicas;
-8. cada decisão gera evento imutável de moderação.
+1. usuário autenticado com cadastro completo envia via `submit_memory`;
+2. RPC valida, sanitiza e aplica rate limit;
+3. contribuição válida é publicada imediatamente; não exigir fila de aprovação manual para toda nova memória;
+4. RPC pública preserva anonimato e exposição mínima;
+5. destaque editorial é separado;
+6. ocultação/rejeição posterior e moderação autorizada preservam trilha. Estados pendentes históricos não são públicos.
 
 Transições concorrentes usam bloqueio de linha. Duas decisões contraditórias sobre um item pendente não podem ser aceitas simultaneamente.
 
@@ -134,7 +132,7 @@ O modelo inclui:
 - `closed`;
 - `archived`.
 
-Uma enquete em `draft` não é pública. Uma enquete fechada pode exibir resultados, mas não aceitar novos votos.
+Uma enquete em `draft` não é pública. Uma enquete fechada pode exibir resultados, mas não aceitar novos votos. Novas contribuições válidas via `submit_poll` exigem cadastro completo e são abertas imediatamente desde 26/09. Enquetes da festa cancelada foram arquivadas em 25/09; preservar votos e não reabrir.
 
 ### Regras de voto
 
@@ -189,7 +187,7 @@ A suíte integrada comprova:
 
 ### Moderação editorial
 
-O workflow `Editorial moderation functional tests` cobre a fila de memórias anônimas e as transições administrativas. Consulte [`../30-contratos/testes-moderacao-editorial.generated.md`](../30-contratos/testes-moderacao-editorial.generated.md).
+O workflow `Editorial moderation functional tests` registra cobertura anterior da fila de memórias anônimas e das transições administrativas; não constitui requisito de aprovação prévia para as novas contribuições válidas. Consulte [`../30-contratos/testes-moderacao-editorial.generated.md`](../30-contratos/testes-moderacao-editorial.generated.md).
 
 ## Segurança de conteúdo
 
@@ -211,7 +209,7 @@ Contribuições podem conter nomes ou fatos sobre terceiros. A moderação deve 
 
 ### Memórias
 
-- memória pendente não aparece publicamente;
+- nova memória válida de membro cadastrado é publicada diretamente; estado pendente legado permanece não público;
 - memória aprovada aparece;
 - memória anônima não revela autor no frontend nem na RPC pública;
 - memória ocultada deixa de aparecer;
@@ -222,7 +220,7 @@ Contribuições podem conter nomes ou fatos sobre terceiros. A moderação deve 
 
 ### Enquetes
 
-- enquete `draft` não é pública;
+- nova enquete válida abre diretamente; `draft`/arquivada não se torna pública automaticamente;
 - enquete aberta aceita voto válido;
 - enquete fechada rejeita voto;
 - opção de outra enquete é rejeitada;
