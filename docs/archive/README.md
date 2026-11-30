@@ -34,9 +34,9 @@ Referências atuais ainda não comprovadas integralmente por automação, execu�
 
 | Documento | Status | Motivo | Referência vigente |
 |---|---|---|---|
-| `docs/ROADMAP.md` | `historical` | Planejamento inicial; parte das funcionalidades foi implementada ou alterada. | Epic #41 e documentação por domínio. |
+| `docs/historico/fontes_originais/docs/ROADMAP.md.original` | `historical` | Planejamento inicial preservado byte a byte. | `docs/ROADMAP.md` e documentação por domínio. |
 | `docs/PRODUCT_SCOPE.md` | `deprecated` | Escopo resumido substituído por visão de produto e domínios. | `docs/00-visao-geral/produto.md` e `docs/10-dominios/README.md`. |
-| `docs/SUPABASE_SCHEMA.md` | `deprecated` | Snapshot parcial limitado às migrations iniciais. | Replay integral de `supabase/migrations/`; contrato gerado pendente. |
+| `docs/SUPABASE_SCHEMA.md` | `deprecated` | Snapshot parcial limitado às migrations iniciais. | Replay integral de `supabase/migrations/`; contratos gerados preservados. |
 | `docs/AUTH_AND_ROLES.md` | `deprecated` | Matriz resumida sem confronto integral com RLS e grants. | `docs/10-dominios/autenticacao-autorizacao-e-roles.md` e `docs/30-contratos/permissoes.md`. |
 | `docs/CHECKIN_FLOW.md` | `deprecated` | Fluxo resumido substituído por domínio e runbook operacional. | `docs/10-dominios/checkin-reembolsos-e-operacao.md` e `docs/40-runbooks/operacao-no-dia-do-evento.md`. |
 | `docs/PHOTO_MODERATION.md` | `deprecated` | Regras incorporadas à documentação de acervo e memórias. | `docs/10-dominios/acervo-fotos-e-moderacao.md` e `docs/10-dominios/memorias-curiosidades-e-enquetes.md`. |
@@ -58,7 +58,7 @@ Referências atuais ainda não comprovadas integralmente por automação, execu�
 Não são históricos, mas aguardam validação adicional:
 
 - `docs/DESIGN_SYSTEM.md` — validação visual, responsiva e de acessibilidade;
-- `docs/DESIGN_TOKENS.md` — comparação com CSS, classes e componentes reais;
+- tokens incorporados ao `docs/DESIGN_SYSTEM.md`; `docs/DESIGN_TOKENS.md` está depreciado;
 - inventários humanos em `docs/30-contratos/` — substituição por contratos gerados;
 - `docs/40-runbooks/*.md` — execução integral, evidências e validação de rollback.
 
@@ -81,6 +81,10 @@ Um documento histórico só pode ser removido quando:
 - sua exclusão não prejudica auditoria;
 - o conteúdo útil foi incorporado a uma referência vigente;
 - a remoção foi revisada explicitamente.
+
+## Acervo preservado em 30/11/2026
+
+Os 111 originais das três branches estão em `docs/historico/fontes_originais/`, com manifestos Git e SHA-256. Os caminhos antigos referenciados continuam classificados como históricos ou depreciados para compatibilidade. O índice principal é `docs/README.md`.
 
 ## Próxima revisão
 

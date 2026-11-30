@@ -187,7 +187,7 @@ A suíte integrada comprova:
 
 ### Moderação editorial
 
-O workflow `Editorial moderation functional tests` cobre a fila de memórias anônimas e as transições administrativas. Consulte [`../30-contratos/testes-moderacao-editorial.generated.md`](../30-contratos/testes-moderacao-editorial.generated.md).
+O workflow `Editorial moderation functional tests` registra cobertura anterior da fila de memórias anônimas e das transições administrativas; não constitui requisito de aprovação prévia para as novas contribuições válidas. Consulte [`../30-contratos/testes-moderacao-editorial.generated.md`](../30-contratos/testes-moderacao-editorial.generated.md).
 
 ## Segurança de conteúdo
 

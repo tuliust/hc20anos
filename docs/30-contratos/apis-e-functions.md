@@ -39,7 +39,7 @@ source_files:
   "buyer_name": "...",
   "buyer_email": "...",
   "buyer_phone": "...",
-  "product_code": "simple|family_full|external_guest",
+  "product_code": "simple",
   "participants": [],
   "extras": [],
   "idempotency_key": "..."
@@ -210,3 +210,6 @@ O gerador deve extrair:
 - RPCs chamadas;
 - providers externos;
 - exemplos de entrada e saída quando houver tipos estáticos.
+
+
+> Contexto de 30/11: exemplos de checkout são históricos ou sintéticos em sandbox autorizado; o evento foi cancelado e as vendas encerradas em 25/09.

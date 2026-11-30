@@ -44,7 +44,7 @@ Código do frontend e módulos executados no navegador.
 | `src/lib/services.ts` | Camada extensa de acesso ao Supabase, normalização e fallbacks. |
 | `src/lib/database.types.ts` | Tipos TypeScript manuais relacionados ao banco. Contrato auxiliar. |
 | `src/lib/checkout.ts` | Cliente do checkout seguro e consulta de status. |
-| `src/lib/publicTicketCatalog.ts` | Seleção e apresentação dos três produtos públicos vigentes. |
+| `src/lib/publicTicketCatalog.ts` | Normalização do catálogo retornado; vendas encerradas após o cancelamento. |
 
 ### `src/app/`
 

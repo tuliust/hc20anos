@@ -43,7 +43,7 @@ Pagamentos criados com **credenciais de teste não disparam notificações Webho
 
 A recepção do webhook deve ser testada separadamente pela ferramenta de teste de Webhooks em **Suas integrações** do Mercado Pago. Como essa notificação simulada pode usar um recurso sem correspondência com um pagamento real consultável pela API, ela comprova principalmente entrega, assinatura e observabilidade do receptor; a aplicação transacional e a emissão de ingressos permanecem cobertas pelos testes SQL/funcionais.
 
-Antes de abrir vendas, faça uma compra real controlada no ambiente de produção e confirme o ciclo completo no banco: `payment_events` -> pedido `approved`/`paid_at` -> `tickets`.
+A validação financeira real exigiria autorização específica e não integra a preparação documental. O evento está cancelado e as vendas encerradas; use apenas cenários sintéticos autorizados para reproduzir o ciclo `payment_events` -> pedido `approved`/`paid_at` -> `tickets`.
 
 ## Pré-condições
 
@@ -197,4 +197,4 @@ Valide pelo menos:
 
 ## Estado de validação
 
-A matriz foi reconciliada com o comportamento documentado do Mercado Pago em setembro de 2026: pagamentos com credenciais de teste não enviam Webhooks de pagamento. O sandbox cobre checkout e retorno; assinatura/entrega de Webhook devem ser testadas pela ferramenta da integração, e o ciclo financeiro completo deve receber um smoke test real controlado antes da abertura geral das vendas. Permanece `draft` até essa validação final.
+A matriz foi reconciliada com o comportamento documentado do Mercado Pago em setembro de 2026: pagamentos com credenciais de teste não enviam Webhooks de pagamento. O sandbox cobre checkout e retorno; assinatura/entrega de Webhook devem ser testadas pela ferramenta da integração, e o ciclo financeiro completo não foi homologado nesta revisão. Permanece `draft`; não autoriza reabertura de vendas ou teste real.
