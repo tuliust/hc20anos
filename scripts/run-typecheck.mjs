@@ -54,10 +54,9 @@ try {
     await writeFile(file, transformed, "utf8");
   }
 
-  const executable = process.platform === "win32"
-    ? path.join(ROOT, "node_modules", ".bin", "tsc.cmd")
-    : path.join(ROOT, "node_modules", ".bin", "tsc");
-  const result = spawnSync(executable, ["-p", "tsconfig.typecheck.json", "--noEmit"], {
+  // Run the local TypeScript CLI with Node on every platform; no shell or .cmd shim.
+  const executable = path.join(ROOT, "node_modules", "typescript", "bin", "tsc");
+  const result = spawnSync(process.execPath, [executable, "-p", "tsconfig.typecheck.json", "--noEmit"], {
     cwd: ROOT,
     stdio: "inherit",
   });
