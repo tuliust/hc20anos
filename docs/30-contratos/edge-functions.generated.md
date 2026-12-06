@@ -1,8 +1,8 @@
 ---
 status: generated
 owner: tuliust
-last_verified: 2026-10-05
-last_verified_commit: d0233035a730393ce6bf8b489f725cd35f010544
+last_verified: 2026-12-05
+last_verified_commit: 8c6ef0720dbeca382c160c2a849228e60954f38c
 generation_command: npm run docs:generate-contracts
 source_files:
   - supabase/functions/

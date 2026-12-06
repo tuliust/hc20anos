@@ -8,7 +8,8 @@
   "git": {
     "deploymentEnabled": {
       "docs/consolidacao-projetos-2027-2026-11-29": false,
-      "main": false
+      "main": false,
+      "fix/projetos2027-estabilizacao-2026-12-05": false
     }
   }
 }

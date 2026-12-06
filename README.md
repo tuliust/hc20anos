@@ -28,3 +28,7 @@ npm.cmd run audit:reproducibility
 **Governança da Frente 01 (30/11/2026):** consolidar documentação antes da execução técnica ordinária; usar conectores e VS Code manual quando necessário, sem depender de Codex. Não acionar CI/deploy, reativar banco, executar migrations/repair, cobrar, reembolsar, transferir, emitir ingresso, registrar check-in ou enviar comunicação real apenas para documentação. Procedimentos de execução são referências para janela autorizada e ambiente isolado; conferir gates vigentes antes de operar.
 
 Não alterar contratos generated manualmente, migrations históricas, tag v1.0.0, branches ou produção apenas para concluir documentação. [Instruções para agentes](guidelines/Guidelines.md) e [auditoria](AUDITORIA_E_MAPA.md).
+
+## Ciclo reduzido PROJETOS 2027 — checkpoint 05/12/2026
+
+[Plano operacional vigente](https://github.com/tuliust/projetos2027-automation/blob/main/RETOMADA.md). Instalação, reprodutibilidade, build e 5 testes de transformação aprovados na base c358935; typecheck Windows corrigido em 8c6ef07. Candidato final: dependências de segurança e override escopado de tar 8.1.3 no Tailwind oxide; audit completo zero em sandbox lockfile-only. Revalidar com Node 22.23.2 e npm 10.9.8 exatos: npm ci, auditorias, reprodutibilidade, typecheck, testes e build; mudança maior de tar exige teste. Supabase inativo; manter acervo, histórico financeiro e vendas encerradas, sem transações ou reativação. Main e produção preservadas. Não publicar antes do aceite.
