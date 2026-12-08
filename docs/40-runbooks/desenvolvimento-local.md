@@ -35,7 +35,7 @@ Preparar um ambiente reproduzível para executar o frontend, validar o build e, 
 ## Retomada Windows
 
 ```powershell
-cd C:\Users\Tulius\Documents\github\hc20anos
+Set-Location -LiteralPath (Join-Path $env:USERPROFILE 'Documents\08 - HC 20 Anos\hc20anos')
 $PastaNode = Join-Path $env:LOCALAPPDATA 'NodePortatil\node-v22.23.2-win-x64'
 $env:Path = "$PastaNode;$env:Path"
 node --version

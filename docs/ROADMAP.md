@@ -33,3 +33,7 @@ Fotografia de trabalho 30/11/2026; planilha central é controle vivo. Não confu
 **Governança da Frente 01 (30/11/2026):** consolidar documentação antes da execução técnica ordinária; usar conectores e VS Code manual quando necessário, sem depender de Codex. Não acionar CI/deploy, reativar banco, executar migrations/repair, cobrar, reembolsar, transferir, emitir ingresso, registrar check-in ou enviar comunicação real apenas para documentação. Procedimentos de execução são referências para janela autorizada e ambiente isolado; conferir gates vigentes antes de operar.
 
 [Histórico](historico/README.md), [runbooks](40-runbooks/README.md), [continuidade](00-visao-geral/continuidade.md).
+
+## Checkpoint organizacional — 08/12/2026
+
+A main anterior a este complemento foi conferida em `1627f4b`, com produção preservada em `a4bb641` (19 commits atrás naquele corte). A correção do caminho Windows no runbook integra este PR #142; não equivale à nova homologação. Os bundles históricos do corte de 25/11 não comprovam cobertura de `1627f4b`. As duas branches adicionais têm commits exclusivos e devem permanecer preservadas. EventoHC permanece inativo. A autorização de 08/12 permite exclusivamente CI documental e integração segura, sem deploy de produção, reativação do banco ou transações. Não tratar o smoke histórico de produção com falhas como aceite. [Issue #141](https://github.com/tuliust/hc20anos/issues/141#issuecomment-7527552292).
