@@ -167,3 +167,7 @@ O gerador deve buscar acessos a:
 - scripts npm e workflows.
 
 Deve classificar por arquivo, runtime, obrigatoriedade inferida, sensibilidade e valor padrão, falhando no CI quando uma variável usada não estiver inventariada.
+
+## Atualização focal — 10/12/2026
+
+A referência do projeto original não mudou com a transferência. URL oficial: `https://tjnqqsbwgjcdzcxykyif.supabase.co`. `src/lib/supabase.ts` lê `VITE_SUPABASE_URL`/`VITE_SUPABASE_ANON_KEY`; o fallback de `api/checkout-create.ts` já usa a URL `.co` correta. Metadados Vercel confirmaram as duas variáveis VITE para production/preview; valores e vínculo efetivo não foram integralmente validados. Conferir host/ref sem imprimir chaves, cabeçalhos ou tokens. Não substituir credenciais, não incluir service role no frontend, não reaplicar migrations ou reabrir comércio. Ver [continuidade](../00-visao-geral/continuidade.md).

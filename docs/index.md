@@ -208,3 +208,7 @@ A classificação completa está em [`archive/README.md`](./archive/README.md). 
 7. planos, auditorias e registros históricos.
 
 A documentação humana explica contexto, intenção, limites e operação. Ela não substitui contratos verificáveis.
+
+## Atualização focal — 10/12/2026
+
+O registro vigente da transferência do Supabase, identidade preservada e resultado do smoke está em [continuidade](00-visao-geral/continuidade.md). A URL canônica e limites de configuração estão em [variáveis de ambiente](30-contratos/variaveis-de-ambiente.md); o procedimento Windows protegido em [desenvolvimento local](40-runbooks/desenvolvimento-local.md). Preservar arquivos históricos e migrations; não reaplicar SQL por causa da transferência.

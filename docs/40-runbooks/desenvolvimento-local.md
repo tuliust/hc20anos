@@ -41,7 +41,7 @@ $env:Path = "$PastaNode;$env:Path"
 node --version
 npm.cmd --version
 git status --short --branch
-git fetch origin
+git fetch --no-prune --no-prune-tags origin
 git rev-list --left-right --count main...origin/main
 npm.cmd run audit:reproducibility
 ```
@@ -164,3 +164,7 @@ Interrompa a validação quando:
 ## Estado de validação
 
 Este runbook foi conferido contra scripts e workflow, mas ainda não foi executado integralmente nesta revisão. Permanece `draft` até uma execução controlada confirmar todos os passos.
+
+## Atualização focal — 10/12/2026
+
+Clone oficial: `C:\Users\Tulius\Documents\08 - HC 20 Anos\hc20anos`. Confirmar root, origin, main, HEAD, status, stashes e worktrees antes de `git fetch --no-prune --no-prune-tags origin`; conferir exit code antes de comparar refs. Usar `git merge --ff-only --no-overwrite-ignore origin/main` somente se elegível. Preservar `.codex/`, arquivos ignorados e ambientes. Node portátil 22.23.2/npm 10.9.8 foi usado apenas na sessão; conferir novamente se necessário. Evidências locais: `%LOCALAPPDATA%\Projetos2027-Evidencias` (AppData oculto por padrão). O smoke 6/6 já está registrado; não repetir por rotina. Ver [continuidade](../00-visao-geral/continuidade.md).
