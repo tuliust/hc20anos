@@ -37,3 +37,7 @@ Fotografia de trabalho 30/11/2026; planilha central é controle vivo. Não confu
 ## Checkpoint organizacional — 08/12/2026
 
 A main anterior a este complemento foi conferida em `1627f4b`, com produção preservada em `a4bb641` (19 commits atrás naquele corte). A correção do caminho Windows no runbook integra este PR #142; não equivale à nova homologação. Os bundles históricos do corte de 25/11 não comprovam cobertura de `1627f4b`. As duas branches adicionais têm commits exclusivos e devem permanecer preservadas. EventoHC permanece inativo. A autorização de 08/12 permite exclusivamente CI documental e integração segura, sem deploy de produção, reativação do banco ou transações. Não tratar o smoke histórico de produção com falhas como aceite. [Issue #141](https://github.com/tuliust/hc20anos/issues/141#issuecomment-7527552292).
+
+## Atualização focal — 10/12/2026
+
+A pendência focal dos seis smoke tests está encerrada: [run 48143793934](https://github.com/tuliust/hc20anos/actions/runs/48143793934), job 149553755340, 6/6 em 23,1 s após a transferência do EventoHC. Não é homologação integral nem teste de pagamento/gravação real. Próximos passos, somente quando necessários: confirmar vínculo efetivo dos ambientes, preservar backups/PR #143 e revisar QA independente. A antiga inatividade do banco é histórica. Ver [continuidade](00-visao-geral/continuidade.md).

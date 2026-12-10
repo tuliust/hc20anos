@@ -12,7 +12,7 @@ Plataforma da Turma 2006 do Colégio Henrique Castriciano, originalmente criada 
 
 ```powershell
 git status --short --branch
-git fetch origin
+git fetch --no-prune --no-prune-tags origin
 git rev-list --left-right --count main...origin/main
 node --version
 npm.cmd --version
@@ -32,3 +32,7 @@ Não alterar contratos generated manualmente, migrations históricas, tag v1.0.0
 ## Ciclo reduzido PROJETOS 2027 — checkpoint 05/12/2026
 
 [Plano operacional vigente](https://github.com/tuliust/projetos2027-automation/blob/main/RETOMADA.md). Instalação, reprodutibilidade, build e 5 testes de transformação aprovados na base c358935; typecheck Windows corrigido em 8c6ef07. Candidato final: dependências de segurança e override escopado de tar 8.1.3 no Tailwind oxide; audit completo zero em sandbox lockfile-only. Revalidar com Node 22.23.2 e npm 10.9.8 exatos: npm ci, auditorias, reprodutibilidade, typecheck, testes e build; mudança maior de tar exige teste. Supabase inativo; manter acervo, histórico financeiro e vendas encerradas, sem transações ou reativação. Main e produção preservadas. Não publicar antes do aceite.
+
+## Atualização focal — 10/12/2026
+
+EventoHC está `ACTIVE_HEALTHY` após transferência realizada pelo titular para a conexão `hc20anos`, preservando a ref `tjnqqsbwgjcdzcxykyif`. URL canônica: `https://tjnqqsbwgjcdzcxykyif.supabase.co`. O smoke de produção foi reexecutado e aprovado 6/6. Consulte o [estado de continuidade](docs/00-visao-geral/continuidade.md) e o [contrato de ambiente](docs/30-contratos/variaveis-de-ambiente.md). Vendas permanecem encerradas; não trocar chaves nem republicar somente pela transferência.
