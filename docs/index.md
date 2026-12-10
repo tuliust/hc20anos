@@ -16,6 +16,8 @@ source_files:
 
 # Catálogo técnico e inventário — HC 20 Anos
 
+> **Navegação vigente — 10/12/2026.** O [roadmap](ROADMAP.md) registra o fechamento de organização de 10/12 e as pendências de homologação. O [README documental](README.md) orienta a entrada, [runbooks](40-runbooks/README.md) reúne procedimentos autorizados, [contratos](30-contratos/README.md) concentra referências técnicas e [histórico](historico/README.md) preserva evidências datadas. Este checkpoint não atualiza a data de verificação dos contratos gerados.
+
 **Entrada principal:** [README documental](README.md). Revisão de novembro: [continuidade](00-visao-geral/continuidade.md), [mutirão](10-dominios/mutirao-contatos.md), [roadmap](ROADMAP.md), [histórico](historico/README.md). Estados de setembro e metadados antigos abaixo são evidência histórica; não presumir vigência de catálogo, execução de Actions, WhatsApp ou produção. **Governança vigente:** somente conectores; não acionar Actions, reativar executores, alterar ambiente, publicar, executar migrations/repair, cobrar, reembolsar, transferir, emitir ingresso, registrar check-in ou enviar comunicação real durante revisão documental. Procedimentos de execução são referências para janela autorizada e ambiente isolado.
 
 Este é o portal de referência técnica, funcional e operacional do projeto **HC 20 Anos**.

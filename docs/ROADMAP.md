@@ -37,3 +37,13 @@ Fotografia de trabalho 30/11/2026; planilha central é controle vivo. Não confu
 ## Checkpoint organizacional — 08/12/2026
 
 A main anterior a este complemento foi conferida em `1627f4b`, com produção preservada em `a4bb641` (19 commits atrás naquele corte). A correção do caminho Windows no runbook integra este PR #142; não equivale à nova homologação. Os bundles históricos do corte de 25/11 não comprovam cobertura de `1627f4b`. As duas branches adicionais têm commits exclusivos e devem permanecer preservadas. EventoHC permanece inativo. A autorização de 08/12 permite exclusivamente CI documental e integração segura, sem deploy de produção, reativação do banco ou transações. Não tratar o smoke histórico de produção com falhas como aceite. [Issue #141](https://github.com/tuliust/hc20anos/issues/141#issuecomment-7527552292).
+
+## Fechamento organizacional — 10/12/2026
+
+Este checkpoint complementa e prevalece sobre pendências organizacionais datadas de 08/12. O corte refere-se à auditoria Windows, não a um novo deploy.
+
+- Fast-forward local `1627f4b` → `a20d3bb` concluído. HEAD alinhado, configuração local não versionada preservada; o status de proteção da árvore de trabalho não significa divergência Git.
+- Um registro de worktree obsoleto removido após validação de metadados e objetos alcançáveis. Um worktree principal mantido, refs inalteradas. Dois pares ZIP/manifesto documentais arquivados com hashes conferidos.
+- Nenhum bundle localizado na varredura local; históricos remotos confirmados por metadados. Cobertura Git de `a20d3bb` não comprovada.
+- No corte remoto anterior, Documentation safety passou, Production smoke falhou em seis cenários (run 48143793934); a causa raiz não foi demonstrada. Não confundir integração documental com homologação. Banco inativo e capacidade da conta são restrições independentes; não reativar ou publicar por conveniência.
+- Novos bundles não autorizados nesta etapa. Preservar backups existentes e arquivos únicos. Não publicar nem alterar dados ou configuração apenas para integrar documentação.
