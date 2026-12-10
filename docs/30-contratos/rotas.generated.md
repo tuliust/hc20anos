@@ -1,8 +1,8 @@
 ---
 status: generated
 owner: tuliust
-last_verified: 2026-12-05
-last_verified_commit: 8c6ef0720dbeca382c160c2a849228e60954f38c
+last_verified: 2026-12-10
+last_verified_commit: 993988de00e36ddf5cc8d14c459994ddc7424ecf
 generation_command: npm run docs:generate-routes
 source_files:
   - src/app/App.tsx
