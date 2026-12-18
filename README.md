@@ -4,11 +4,17 @@ Plataforma da Turma 2006 do Colégio Henrique Castriciano, originalmente criada 
 
 **Referência documental:** [docs/README.md](docs/README.md). O [índice técnico](docs/index.md) permanece catálogo detalhado de contratos e runbooks, não segundo guia mestre.
 
+## Continuidade — 11/12/2026
+
+O [checkpoint vigente](docs/00-visao-geral/continuidade.md) registra a main `1f09aa4` reconciliada, o PR #144 integrado e a prioridade focal encerrada. Produção de referência `a4bb641`; transferência do Supabase preservou a ref original. Não repetir smoke, sincronização, CI ou publicação por organização. Vendas encerradas, limpeza suspensa.
+
 ## Identidade e retomada
 
 - Repositório tuliust/hc20anos; baseline de código a4bb641788b7fcf018058a4c4453d6f0f4814f0c.
 - Produção de referência https://www.hc20anos.com.br; Supabase original tjnqqsbwgjcdzcxykyif; não recriar ou substituir por mocks.
 - Windows: pasta existente hc20anos, Node **22.23.2**, npm **10.9.8**, Vite **6.4.3**. Preservar Node 24 global e arquivos locais.
+
+Comandos de referência para intervenção técnica autorizada, não checklist a repetir na organização atual:
 
 ```powershell
 git status --short --branch
@@ -29,9 +35,9 @@ npm.cmd run audit:reproducibility
 
 Não alterar contratos generated manualmente, migrations históricas, tag v1.0.0, branches ou produção apenas para concluir documentação. [Instruções para agentes](guidelines/Guidelines.md) e [auditoria](AUDITORIA_E_MAPA.md).
 
-## Ciclo reduzido PROJETOS 2027 — checkpoint 05/12/2026
+## Ciclo reduzido PROJETOS 2027 — checkpoint histórico 05/12/2026
 
-[Plano operacional vigente](https://github.com/tuliust/projetos2027-automation/blob/main/RETOMADA.md). Instalação, reprodutibilidade, build e 5 testes de transformação aprovados na base c358935; typecheck Windows corrigido em 8c6ef07. Candidato final: dependências de segurança e override escopado de tar 8.1.3 no Tailwind oxide; audit completo zero em sandbox lockfile-only. Revalidar com Node 22.23.2 e npm 10.9.8 exatos: npm ci, auditorias, reprodutibilidade, typecheck, testes e build; mudança maior de tar exige teste. Supabase inativo; manter acervo, histórico financeiro e vendas encerradas, sem transações ou reativação. Main e produção preservadas. Não publicar antes do aceite.
+Instalação, reprodutibilidade, build e 5 testes de transformação aprovados na base c358935; typecheck Windows corrigido em 8c6ef07. Candidato final: dependências de segurança e override escopado de tar 8.1.3 no Tailwind oxide; audit completo zero em sandbox lockfile-only. Naquele corte, ainda restava validar com Node 22.23.2 e npm 10.9.8 exatos: npm ci, auditorias, reprodutibilidade, typecheck, testes e build; mudança maior de tar exigia teste naquele corte. Supabase inativo; manter acervo, histórico financeiro e vendas encerradas, sem transações ou reativação. Main e produção preservadas. Não publicar antes do aceite.
 
 ## Atualização focal — 10/12/2026
 
